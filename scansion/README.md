@@ -141,3 +141,13 @@ This part of the project sticks to local surface rewrite rules and has no lexico
 - Elegiac couplets, by adding a dactylic pentameter matcher alongside `match_hexameter`.
 - An optional small wordlist toggle for Homeric digamma.
 - Live in-browser input on the GitHub Pages demo (e.g. via Pyodide).
+
+## References
+
+The rules implemented here follow standard Classical grammars and scansion guides:
+
+- **Latin prosody & hexameter:**
+  - J. H. Allen & J. B. Greenough, *New Latin Grammar* on Dickinson College Commentaries: [Quantity of Syllables](https://dcc.dickinson.edu/grammar/latin/quantity-syllables) (nature, position, `x`/`z`, `h`, `qu`/`gu`, consonantal `i`, *muta cum liquida*) and [General Rules of Quantity](https://dcc.dickinson.edu/grammar/latin/general-rules-quantity).
+- **Homeric Greek prosody & hexameter:**
+  - D. B. Monro, *A Grammar of the Homeric Dialect* on Dickinson College Commentaries: [Hexameter](https://dcc.dickinson.edu/grammar/monro/hexameter), [Elision, Crasis, Synizesis](https://dcc.dickinson.edu/grammar/monro/elision-crasis-synizesis), [Hiatus](https://dcc.dickinson.edu/grammar/monro/hiatus), and [Summary of Evidence for ϝ](https://dcc.dickinson.edu/grammar/monro/summary-evidence-%CF%9D).
+  - Dickinson College Commentaries, [The Dactylic Hexameter (Greek)](https://dcc.dickinson.edu/dactylic-hexameter-greek).
