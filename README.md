@@ -20,7 +20,7 @@
   </tr>
 </table>
 
-Five small, self-contained projects built around one question: what happens if you write down a few local, mechanical rewrite rules and let them run? Depending on the folder, the answer is a crystal defect gliding across a lattice, a chemical soup that oscillates, a chord progression traced across the Tonnetz, a natural deduction proof, or a line of Virgil scanned into feet.
+Five small, self-contained projects built around exploring what happens when you write down a few local, mechanical rewrite rules and let them run. Depending on the folder, the answer is a crystal defect gliding across a lattice, a chemical soup that oscillates, a chord progression traced across the Tonnetz, a natural deduction proof, or a line of Virgil scanned into feet.
 
 Each folder has its own explicit rules instead of relying on a generic rewriting framework, so you can follow how a local move leads to the large-scale result. The first three are visual and shown above. `logic/` and `scansion/` print text, so they are illustrated with sample output further down.
 
@@ -37,8 +37,6 @@ Each folder has its own explicit rules instead of relying on a generic rewriting
 | [`scansion/`](scansion/README.md) | Classical languages | Unicode NFD phonological passes (elision, diphthongs, weight by position, synizesis) | Hexameter scansion, caesura detection, rewrite traces and hoverable HTML for Virgil and Homer |
 
 ---
-
-## A closer look
 
 ### [`graphs/`](graphs/README.md): graph rewriting experiments
 
