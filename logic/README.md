@@ -7,6 +7,8 @@ The rewriting happens on the proof state. Each inference rule is a local rewrite
 ## Usage
 
 ```bash
+cd logic
+
 # Prove a sequent
 python fitch.py "P | Q, Q -> R, ~R |- P"
 

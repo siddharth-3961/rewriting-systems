@@ -80,6 +80,7 @@ Each step lands on an adjacent triangle with no wrapping. When a closed cycle li
 ## Usage
 
 ```bash
+cd tonnetz
 pip install -r requirements.txt
 
 # 1. Verify mathematical invariants (involutions, 1-2 st moves, cycle orders 6/8/24)

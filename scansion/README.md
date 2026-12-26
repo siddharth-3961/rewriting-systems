@@ -6,31 +6,35 @@ Scans dactylic hexameter for macronized Latin (Virgil) and polytonic Homeric Gre
 
 ## Usage
 
-Requires Python 3.8+ (standard library only, no install step). Run commands from the repo root.
+Requires Python 3.10+ (standard library only; no install step). Run commands from inside `scansion/`.
+
+```bash
+cd scansion
+```
 
 Run the built-in 11-line Virgil and Homer demo:
 
 ```bash
-python scansion/scan.py --demo
+python scan.py --demo
 ```
 
 Scan a single line (language is auto-detected from the script):
 
 ```bash
-python scansion/scan.py "Arma virumque canō, Trōiae quī prīmus ab ōrīs"
-python scansion/scan.py "Μῆνιν ἄειδε, θεά, Πηληϊάδεω Ἀχιλῆος"
+python scan.py "Arma virumque canō, Trōiae quī prīmus ab ōrīs"
+python scan.py "Μῆνιν ἄειδε, θεά, Πηληϊάδεω Ἀχιλῆος"
 ```
 
 Inspect the step-by-step rewrite passes and per-syllable weight ledger:
 
 ```bash
-python scansion/scan.py --trace "nātum ante ōra patris, patrem quī obtruncat ad ārās"
+python scan.py --trace "nātum ante ōra patris, patrem quī obtruncat ad ārās"
 ```
 
 Generate a standalone HTML scansion sheet:
 
 ```bash
-python scansion/scan.py --demo --html docs/scansion.html
+python scan.py --demo --html ../docs/scansion.html
 ```
 
 **Input tips:**
